@@ -1,0 +1,2 @@
+#!/bin/bash
+echo "Hello, Git Bash! This is my first script."
