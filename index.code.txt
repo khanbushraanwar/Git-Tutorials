@@ -1,2 +1,3 @@
 #!/bin/bash
 echo "Hello, Git Bash! This is my first script."
+" todays date is: $"(29/9/25)"
